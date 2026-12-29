@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://baralaayush.github.io/newportfolio/"><strong>🌐 Visit Portfolio</strong></a>
+  <a href="https://baralaayush.com.np"><strong>🌐 Visit Portfolio</strong></a>
 </p>
 
 <p align="center">
